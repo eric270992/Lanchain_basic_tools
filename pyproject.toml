@@ -1,0 +1,26 @@
+[project]
+name = "langchain-tools-1"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Eric Clota Ortiz",email = "eclota@eio.cat"}
+]
+readme = "README.md"
+requires-python = ">=3.9,<4.0"
+dependencies = [
+    "langchain (>=0.3.27,<0.4.0)",
+    "langchain-openai (>=0.3.28,<0.4.0)",
+    "langchain-community (>=0.3.27,<0.4.0)",
+    "openai (>=1.99.3,<2.0.0)",
+    "python-dotenv (>=1.1.1,<2.0.0)",
+    "langchain-google-genai (>=2.1.9,<3.0.0)",
+    "langgraph (>=0.6.4,<0.7.0)"
+]
+
+[tool.poetry]
+packages = [{include = "langchain_tools_1", from = "src"}]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
