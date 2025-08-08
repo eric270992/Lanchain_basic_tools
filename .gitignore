@@ -1,0 +1,27 @@
+# Ignora l'entorn virtual creat per Poetry (si el crees dins del projecte)
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# Ignora fitxers de configuració locals
+.idea/
+.vscode/
+*.swp
+
+# Ignora carpetes de build i dist
+build/
+dist/
+*.egg-info/
+
+# Ignora fitxers secrets
+.env
+
+# Ignora fitxers de logs
+*.log
